@@ -1,35 +1,35 @@
 export function SiteFooter() {
   return (
-    <footer id="contact" className="bg-[oklch(0.18_0.01_270)] text-white/80">
-      <div id="book" className="mx-auto max-w-7xl px-4 sm:px-6 py-20 sm:py-24">
-        <div className="grid md:grid-cols-[1.4fr_1fr_1fr] gap-12">
+    <footer id="contact" className="bg-foreground text-background">
+      <div id="book" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20">
+        <div className="grid gap-12 border-b border-background/20 pb-12 md:grid-cols-[1.4fr_1fr_1fr]">
           <div>
-            <div className="font-display text-2xl text-white font-semibold">
-              CozyInn<span className="text-primary">.</span>
+            <div className="font-display text-3xl font-medium">
+              The Sunday House
             </div>
-            <p className="mt-3 max-w-sm text-sm text-white/60 leading-relaxed">
-              Premium shortlet rentals designed for travelers who refuse to compromise.
+            <p className="mt-3 max-w-sm text-sm leading-relaxed text-background/70">
+              Premium shortlet stays, thoughtfully chosen for time well spent.
             </p>
             <a
               href="mailto:hello@cozyinn.rentals"
-              className="mt-6 inline-flex items-center rounded-full bg-primary text-primary-foreground px-6 py-3 text-sm font-semibold hover:opacity-90 transition"
+              className="mt-6 inline-flex min-h-11 items-center bg-primary px-5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
             >
-              Book Your Stay
+              Book your stay
             </a>
           </div>
 
           <div>
-            <h4 className="text-xs uppercase tracking-[0.25em] text-white/50 mb-4">Explore</h4>
-            <ul className="space-y-2.5 text-sm">
-              <li><a href="#features" className="hover:text-white transition">Features</a></li>
-              <li><a href="#reviews" className="hover:text-white transition">Reviews</a></li>
-              <li><a href="#book" className="hover:text-white transition">Book</a></li>
+            <h4 className="mb-4 text-xs font-semibold uppercase text-background/60">Explore</h4>
+            <ul className="space-y-2.5 text-sm text-background/90">
+              <li><a href="#properties" className="transition-colors hover:text-primary">The collection</a></li>
+              <li><a href="#features" className="transition-colors hover:text-primary">Amenities</a></li>
+              <li><a href="#reviews" className="transition-colors hover:text-primary">Guest notes</a></li>
             </ul>
           </div>
 
           <div>
-            <h4 className="text-xs uppercase tracking-[0.25em] text-white/50 mb-4">Contact</h4>
-            <ul className="space-y-2.5 text-sm">
+            <h4 className="mb-4 text-xs font-semibold uppercase text-background/60">Contact</h4>
+            <ul className="space-y-2.5 text-sm text-background/90">
               <li>hello@cozyinn.rentals</li>
               <li>+1 (555) 010-7788</li>
               <li>Mon–Sun · 24/7</li>
@@ -37,9 +37,9 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-16 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/50">
-          <span>© {new Date().getFullYear()} CozyInn Rentals. All rights reserved.</span>
-          <span>Crafted for comfort.</span>
+        <div className="flex flex-col items-start justify-between gap-3 pt-6 text-xs text-background/60 sm:flex-row sm:items-center">
+          <span>© {new Date().getFullYear()} The Sunday House. All rights reserved.</span>
+          <span>Made for time well spent.</span>
         </div>
       </div>
 

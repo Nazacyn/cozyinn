@@ -13,30 +13,30 @@ const features = [
 
 export function FeaturesGrid() {
   return (
-    <section id="features" className="bg-muted/40 py-20 sm:py-28">
+    <section id="features" className="border-y border-border bg-muted/40 py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
-        <div className="max-w-2xl">
-          <span className="text-xs uppercase tracking-[0.3em] text-primary font-medium">The Space</span>
-          <h2 className="mt-3 font-display text-3xl sm:text-5xl font-medium">
-            Everything you need, <em className="not-italic text-primary">nothing you don't</em>.
-          </h2>
-          <p className="mt-4 text-muted-foreground">
+        <div className="grid gap-5 border-b border-border pb-8 md:grid-cols-[1.2fr_0.8fr] md:items-end">
+          <div className="max-w-3xl">
+            <span className="text-xs font-semibold uppercase text-primary">The details</span>
+            <h2 className="mt-3 font-display text-4xl font-medium sm:text-6xl">
+              Everything you need, <em className="not-italic text-primary">nothing you don't</em>.
+            </h2>
+          </div>
+          <p className="max-w-md leading-relaxed text-muted-foreground">
             Thoughtfully equipped so you can settle in the moment you arrive.
           </p>
         </div>
 
-        <div className="mt-14 grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
-          {features.map(({ icon: Icon, title, desc }) => (
-            <div
-              key={title}
-              className="group rounded-2xl bg-card border border-border/70 p-5 sm:p-6 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5 transition"
-            >
-              <div className="h-11 w-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
-                <Icon className="h-5 w-5" />
+        <div className="mt-10 grid grid-cols-1 gap-x-10 sm:grid-cols-2 lg:grid-cols-4">
+          {features.map(({ icon: Icon, title, desc }, index) => (
+            <article key={title} className="border-t border-border py-5 sm:py-6">
+              <div className="flex items-center justify-between">
+                <Icon className="h-5 w-5 text-primary" aria-hidden="true" />
+                <span className="font-display text-sm text-muted-foreground">0{index + 1}</span>
               </div>
-              <h3 className="mt-5 font-display text-lg font-semibold">{title}</h3>
-              <p className="mt-1.5 text-sm text-muted-foreground leading-relaxed">{desc}</p>
-            </div>
+              <h3 className="mt-6 font-display text-xl font-medium">{title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{desc}</p>
+            </article>
           ))}
         </div>
       </div>

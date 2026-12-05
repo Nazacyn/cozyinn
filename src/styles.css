@@ -69,7 +69,7 @@
 
 :root {
   --radius: 0.625rem;
-  /* CozyInn luxury palette: clean white, deep charcoal, royal blue #0070f3 */
+  /* The Sunday House palette: clean white, deep charcoal, royal blue #0070f3 */
   --background: oklch(1 0 0);
   --foreground: oklch(0.18 0.01 270);
   --card: oklch(1 0 0);
@@ -144,6 +144,11 @@
     border-color: var(--color-border);
   }
 
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
+
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
@@ -153,6 +158,12 @@
 
   h1, h2, h3, .font-display {
     font-family: var(--font-display);
-    letter-spacing: -0.02em;
+    letter-spacing: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }

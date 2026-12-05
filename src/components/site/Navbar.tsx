@@ -1,20 +1,20 @@
 export function Navbar() {
   return (
-    <header className="fixed top-0 inset-x-0 z-40 backdrop-blur-md bg-background/70 border-b border-border/60">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 h-16 flex items-center justify-between">
-        <a href="#top" className="font-display text-xl font-semibold tracking-tight">
-          CozyInn<span className="text-primary">.</span>
+    <header className="fixed inset-x-0 top-0 z-40 border-b border-border/70 bg-background/90 backdrop-blur-md">
+      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6">
+        <a href="#top" className="font-display text-xl font-medium sm:text-2xl" aria-label="The Sunday House home">
+          The Sunday House
         </a>
-        <nav className="hidden md:flex items-center gap-8 text-sm text-muted-foreground">
-          <a href="#features" className="hover:text-foreground transition">Features</a>
-          <a href="#reviews" className="hover:text-foreground transition">Reviews</a>
-          <a href="#contact" className="hover:text-foreground transition">Contact</a>
+        <nav aria-label="Main navigation" className="hidden items-center gap-7 text-sm text-muted-foreground md:flex">
+          <a href="#properties" className="transition-colors hover:text-foreground">The collection</a>
+          <a href="#features" className="transition-colors hover:text-foreground">Amenities</a>
+          <a href="#reviews" className="transition-colors hover:text-foreground">Guest notes</a>
         </nav>
         <a
           href="#book"
-          className="inline-flex items-center rounded-full bg-primary text-primary-foreground px-4 sm:px-5 py-2 text-sm font-medium shadow-sm hover:opacity-90 transition"
+          className="inline-flex min-h-11 items-center border border-foreground px-4 text-sm font-medium text-foreground transition-colors hover:bg-foreground hover:text-background sm:px-5"
         >
-          Book Now
+          Reserve a stay
         </a>
       </div>
     </header>

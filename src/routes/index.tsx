@@ -10,10 +10,14 @@ import { VoiceflowWidget } from "@/components/site/VoiceflowWidget";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "CozyInn Rentals — Premium Shortlet Stays" },
-      { name: "description", content: "Book curated, luxury shortlet apartments. Smart locks, infinity pool, 24/7 concierge — your premium home away from home." },
-      { property: "og:title", content: "CozyInn Rentals — Premium Shortlet Stays" },
-      { property: "og:description", content: "Book curated, luxury shortlet apartments. Smart locks, infinity pool, 24/7 concierge." },
+      { title: "The Sunday House — Refined Shortlet Stays" },
+      { name: "description", content: "Discover ten thoughtfully curated shortlet homes, with considered amenities and nightly rates from $120." },
+      { property: "og:title", content: "The Sunday House — Refined Shortlet Stays" },
+      { property: "og:description", content: "Discover ten thoughtfully curated shortlet homes, with considered amenities and nightly rates from $120." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
+      { name: "twitter:title", content: "The Sunday House — Refined Shortlet Stays" },
+      { name: "twitter:description", content: "Discover ten thoughtfully curated shortlet homes, with considered amenities and nightly rates from $120." },
     ],
   }),
   component: Index,
