@@ -4,7 +4,8 @@
 
 - Replace the CozyInn name with **The Sunday House** across the visible page and its search/social titles and descriptions.
 - Restyle the existing one-page stay-booking experience with a more editorial feel: stronger serif typography, spacious magazine-like composition, refined section dividers, and quieter property listings.
-- Preserve the current white, deep charcoal, and royal-blue palette, the existing property details and prices, booking links, and Voiceflow widget.
+- Set all ten nightly rates in USD across the confirmed $120–$300 range, preserving the current relative price ordering.
+- Preserve the current white, deep charcoal, and royal-blue palette, property details, booking links, and Voiceflow widget.
 
 ## Technical details
 
