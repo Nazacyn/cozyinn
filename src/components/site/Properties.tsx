@@ -3,7 +3,7 @@ import { ArrowUpRight, Home, Building2, Heart, Hotel, Crown, Waves, Moon, Briefc
 type Property = {
   name: string;
   type: string;
-  price: string;
+  price: number;
   img: string;
   icon: React.ComponentType<{ className?: string }>;
 };
